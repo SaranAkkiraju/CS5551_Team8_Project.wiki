@@ -30,18 +30,26 @@ Primary objective of this project is to provide cross platform application which
 ### 	Features when online 
 
 I.	User shall be able to login to system using username and password.
+
 II.	User shall be able to input his/her symptoms into search box provided.
+
 III.	User shall use the system with good and interactive GUI.
+
 IV.	System shall have learning module which will query database and determine what treatment may be necessary for 
         provided symptoms.
+
 V.	User shall able to get approximate cost with proper explanation with good user interface.
+
 VI.	User shall able to view his/her profile. 
+
 VII.	User shall able to view his/her treatment history.
 
 ### 	Features when offline
 
 I.	User shall able to view his/her profile.
+
 II.	User shall able to view his/her treatment history.
+
 III.	User shall able to be logged in.
 
 #      Related Work
@@ -61,4 +69,4 @@ https://www.uhc.com/individual-and-family/member-resources/health-care-tools/cos
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/GitHub%20Issues_1.PNG)
 
 
-https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/GitHub%20Issues_2.PNG
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/GitHub%20Issues_2.PNG)
