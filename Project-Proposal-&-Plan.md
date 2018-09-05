@@ -53,3 +53,12 @@ Webpage of united health care provides search tool that helps user look up for t
 ## 	Bibliography 
 
 https://www.uhc.com/individual-and-family/member-resources/health-care-tools/cost-estimator
+
+#      Project Plan
+
+       Below we have included ZenHub screenshot 
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/GitHub%20Issues_1.PNG)
+
+
+https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/GitHub%20Issues_2.PNG
