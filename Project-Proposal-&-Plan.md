@@ -13,54 +13,45 @@
 
 ## 	Motivation
 
-Needless to say health care in US is expensive. It will be convenient for patient to know how much they would be charged before visiting doctor. So in this way patient will be prepared for expense well in advance. It will be favorable for user if there is system that predicts approximate cost based on symptoms. So we have decided to come up with the system that provides this service if user just give symptoms in layman terms as input. 
+Planning a vacation within budget takes serious brainstorming, specially if someone is new to that area. May be vague plan we do cost lot of money than it would cost with a proper plan. Or if we just stick to budget we may miss out places worth visiting in that area. So it would be very convenient if there is a system that takes all our interests and duration and give us appropriate plan taking into consideration of our time, money and interest constraints. 
 
 ## 	Significance/Uniqueness
 
-There are existing systems which will provide approximate cost for consulting doctor if we give exactly what we will be getting at hospital. For instance if we want to get a vaccination, system will provide approximate rate of vaccination plus consultation fee. But how will a patient know what needs to be done at hospital before consulting a doctor. There is no other way to learn except to assume vaguely by looking it at internet which is not reliable at all. 
+There are many existing websites which gives us travel guidance. These websites are well established and are friendly to use, for example take google travel or make my trip etc. But what they do lack is they do not take users concerns like what user likes to visit or is it within budget of user or duration all together. Usually the important concern will be budget which no other existing website will cover.
+What we are 
 
-Application which we are developing addresses this problem. It will give us the cost estimation with just symptoms.
+Website which we are developing concentrates on users budget which is a important concern.
 
 ## 	Objective
 
-Primary objective of this project is to provide cross platform application which will provide estimation of cost that may be charged for consultation of doctor by taking symptoms of user as input.  Visit to doctor may include common reasons like cold or fever to big issues like fracture. User just have to provide some symptoms in layman terms. Our system will learn from symptoms provided by the user and determine what might be done in hospital by querying database of previous records and will provide approximate cost to user.
+Primary objective of this project is to provide user with a felicitous plan by taking user's input like budget, duration and interests. User will have to select interests like adventurous, pilgrimages, scenic, cultural. User will be getting plan that is within budget of user and covers users interests and fits within duration. 
 
 ## 	System Features
 
-### 	Features when online 
-
 I.	User shall be able to login to system using username and password.
 
-II.	User shall be able to input his/her symptoms into search box provided.
+II.	User shall be able to register if he/she do not have account yet.
 
-III.	User shall use the system with good and interactive GUI.
+III.    User shall be able to login using Google and Facebook.
+	
+IV.	User shall use the system with good and interactive GUI.
 
-IV.	System shall have learning module which will query database and determine what treatment may be necessary for 
-        provided symptoms.
+V.	User shall able to input interests, duration and Budget.
 
-V.	User shall able to get approximate cost with proper explanation with good user interface.
+VI.	System shall have germane algorithm which will come up with a proper plan that is within budget and duration 
+        mentioned and includes user's interest. 
 
-VI.	User shall able to view his/her profile. 
-
-VII.	User shall able to view his/her treatment history.
-
-### 	Features when offline
-
-I.	User shall able to view his/her profile.
-
-II.	User shall able to view his/her treatment history.
-
-III.	User shall able to be logged in.
+VII.	User shall able to view plan with understandable layout. 
 
 #      Related Work
 
 ## 	Projects done by others
 
-Webpage of united health care provides search tool that helps user look up for the care they need and provides average health care estimates.
+There is existing application "Google trips" which gives appropriate plans based on user interest.
 
 ## 	Bibliography 
 
-https://www.uhc.com/individual-and-family/member-resources/health-care-tools/cost-estimator
+https://get.google.com/trips/
 
 #      Project Plan
 
