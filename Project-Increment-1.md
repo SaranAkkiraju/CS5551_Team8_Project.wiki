@@ -24,7 +24,13 @@ Existing Services/REST API:
 ## Detail Design of Features:
 ### 1. WireFrames& mockup:
 
-**Basic Functionality: **
+![WF1](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Capture.PNG)
+
+![WF2](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/RegisterPage.PNG)
+
+![WF3](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/AboutPage.PNG)
+
+**Basic Functionality:**
 First thing that a user should be seeing is a Login page, which has a username and password fields. Once the user provides his/her username and password he/she will be prompted to home page. Login can also be done using Google and Facebook. 
 User registration is required before logging into the application, on clicking Sign up here link in the login page, user will be prompted to Registration page, where user has to enter details like First name, Last name, Email id, Password, Conform Password, Security question and its Answer, a link to comply with Terms and conditions and then press Signup button.
 After successful registration user will be asked to login to the application, after logging in user will be prompted to Home page. Home page consists of tabs to Contact Us, About Us pages where user can see the details of Admin and about the application details.
@@ -42,7 +48,13 @@ Any point of time user can logout from the system upon pressing Logout button.
 
 ## 3. User Stories
 
+![USerStories](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/UserStories.PNG)
 ## 4. Testing
+
+![Test1](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Testing1.PNG)
+![Test2](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Testing2.PNG)
+![Test3](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Testing3.PNG)
+![Test4](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Testing4.PNG)
 
 ## Travel Explorer – Web Application:
 
