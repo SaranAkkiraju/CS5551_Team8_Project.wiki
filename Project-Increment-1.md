@@ -79,7 +79,10 @@ User will now be prompted to Login Page, Some fields in the Registration Page ar
  
 ![Home1](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/SourceCode/images/HomePage1.PNG)
 
+
 ![Home2](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/SourceCode/images/HomePage2.PNG)
+
+
 Home page consists of a Tab which links to Contact, About Us pages and to Logout from the System. It takes the User Input of Destination, from and to dates of the trip, Budget of the User and Interests.
 
 ### About Us
