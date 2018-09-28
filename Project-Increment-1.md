@@ -108,7 +108,7 @@ This page tells about why a user should be using our website.
 
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Contributors.PNG) 
 
-### Bibliography:
-
+### References:
+https://developers.google.com/api-client-library/javascript/features/authentication
 
 
