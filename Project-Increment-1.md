@@ -22,7 +22,7 @@ Existing Services/REST API:
 * http://www.programmableweb.com/api/smartpea-grocery/
 
 ## Detail Design of Features:
-**1. WireFrames& mockup:**
+### 1. WireFrames& mockup:
 
 **Basic Functionality: **
 First thing that a user should be seeing is a Login page, which has a username and password fields. Once the user provides his/her username and password he/she will be prompted to home page. Login can also be done using Google and Facebook. 
@@ -76,7 +76,7 @@ Home page consists of a Tab which links to Contact, About Us pages and to Logout
 This page tells about why a user should be using our website.
 
 ### Contact Page
-https://github.com/shannu1221/CS5551_Team8_Project/blob/master/SourceCode/images/ContactUS.PNG
+![ContactUS](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/SourceCode/images/ContactUS.PNG)
  
 ## Project Management
 
