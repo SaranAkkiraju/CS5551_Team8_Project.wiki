@@ -12,10 +12,12 @@ Features developed for Increment1:
 3.	Registration page
 4.	Contact Us page
 5.	About Us page
+
 Existing Services/REST API: 
 http://api2.bigoven.com/
 http://developer.groceryserver.com/
 http://www.programmableweb.com/api/smartpea-grocery/
+
 Detail Design of Features:
 1. WireFrames& mockup:
 
