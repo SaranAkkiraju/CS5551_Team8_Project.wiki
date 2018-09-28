@@ -17,7 +17,10 @@ Features developed for Increment1:
 5.	About Us page
 
 Existing Services/REST API: 
+
 * https://developers.google.com/knowledge-graph/
+* https://console.developers.google.com/google/maps-apis/
+
 
 ## Detail Design of Features:
 ### 1. WireFrames& mockup:
