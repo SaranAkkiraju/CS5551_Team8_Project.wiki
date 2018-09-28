@@ -93,11 +93,16 @@ This page tells about why a user should be using our website.
 ## Project Management
 
 ### Board Issues:
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Issues_Closed.PNG)
  
 ### ZenHub report:
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/BurnDownChart.PNG)
  
 ### Contribution chart :
- 
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Contributors.PNG) 
 
 ### Bibliography:
 
