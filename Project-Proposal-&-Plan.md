@@ -1,6 +1,6 @@
 # Project Pre Proposal
 
-## 	Project Title: Cost estimator from symptoms of a user.
+## 	Project Title: Travel Explorer.
 ## 	Team: 8
 ## 	Members: 
         Name                                                                Class ID
