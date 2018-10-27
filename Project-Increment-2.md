@@ -141,7 +141,6 @@ This page tells about why a user should be using our website.
 
 ## References:
 
-https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Increment2_refer.PNG
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Increment2_refer.PNG)
 
 
