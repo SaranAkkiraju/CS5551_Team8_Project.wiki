@@ -27,25 +27,31 @@ https://developers.google.com/places/web-service/photos
 
 ## Detail Design of Features:
 
-1.	Wireframes& mockup:
+## 1.	Wireframes& mockup:
 
-a)	Login Page
+### a)	Login Page
 
 ![WF1](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Capture.PNG)
  
-b)	Register Page
+### b)	Register Page
 
 ![WF2](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/RegisterPage.PNG)
  
-c)	About Page
+### c)	About Page
 
 ![WF3](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/AboutPage.PNG)
  
-d)	Contact Page
+### d)	Contact Page
 
-e)	Home Page
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/ContactPage.PNG)
+
+### e)	Home Page
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage.PNG)
  
-f)	Displaying search results in Home Page
+### f)	Displaying search results in Home Page
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage4.PNG)
  
 ## Basic Functionality: 
 
@@ -56,23 +62,23 @@ In Home Page we have 5 fields Destination(Place field), Date (from and to), Budg
 Any point of time user can logout from the system upon pressing Logout button.
 
 
-2.1 Architecture diagram:
+## 2.1 Architecture diagram:
  
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/TravelAppArchitecture.PNG)
 
-2.2 Sequence Diagram:
+## 2.2 Sequence Diagram:
  
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/SequenceNew.PNG)
 
-2.3 Class Diagram:
+## 2.3 Class Diagram:
 
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/ClassDiagramNew.PNG) 
 
-3. User Stories
+## 3. User Stories
 
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/UserStoriesIncrement2.PNG)
 
-4. Testing
+## 4. Testing
 
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Testcase1.PNG)
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Testcase2.PNG)
@@ -83,7 +89,7 @@ Any point of time user can logout from the system upon pressing Logout button.
 
 ### Login Page
 
-![Login](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/SourceCode/images/login_Page.PNG)
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/LoginPageNew.PNG)
  
 This is the first page that a user will be seeing upon reaching to website. Registration of a user is must before logging into the system. User can login with his credentials entered during Registration or can login using Google or Facebook authentication.
 
@@ -114,8 +120,9 @@ Home page consists of a Tab which links to Contact, About Us pages and to Logout
 
 ### About Us
 
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/AboutPageNew.PNG)
 
- This page tells about why a user should be using our website.
+This page tells about why a user should be using our website.
 
 ### Contact Page
 
@@ -134,8 +141,6 @@ Home page consists of a Tab which links to Contact, About Us pages and to Logout
 ## Contribution chart:
 
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Contributions_Increment2.PNG)
-
-
 
 References:
 
