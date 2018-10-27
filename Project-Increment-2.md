@@ -20,10 +20,7 @@
 
 ## Existing Services/REST API: 
 
-https://console.developers.google.com/google/maps-apis/
-https://developers.google.com/places/web-service/search
-https://developers.google.com/places/web-service/details
-https://developers.google.com/places/web-service/photos
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/APIs.PNG)
 
 ## Detail Design of Features:
 
@@ -144,9 +141,7 @@ This page tells about why a user should be using our website.
 
 ## References:
 
-https://developers.google.com/maps/documentation/
-
-https://developers.google.com/photos/library/guides/get-started
+https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Increment2_refer.PNG
 
 
 
