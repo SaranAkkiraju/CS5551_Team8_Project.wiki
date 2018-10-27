@@ -142,7 +142,11 @@ This page tells about why a user should be using our website.
 
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Contributions_Increment2.PNG)
 
-References:
+## References:
+
+https://developers.google.com/maps/documentation/
+
+https://developers.google.com/photos/library/guides/get-started
 
 
 
