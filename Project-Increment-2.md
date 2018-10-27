@@ -13,21 +13,28 @@ Detail Design of Features:
 1.	Wireframes& mockup:
 
 a)	Login Page
- 
+
+
+
 b)	Register Page
- 
+
 c)	About Page
- 
+
+
 
 
 d)	Contact Page
  
 
-
-
 e)	Home Page
+
+
+
  
 f)	Displaying search results in Home Page
+https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage3.PNG
+
+
  
 
 Basic Functionality: 
@@ -134,12 +141,16 @@ Interest: Party	All the Party places for that destination are displayed	pass
 Travel Explorer – Web Application:
 
 Login Page
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/LoginPageNew.PNG) 
  
 This is the first page that a user will be seeing upon reaching to website. Registration of a user is must before logging into the system. User can login with his credentials entered during Registration or can login using Google or Facebook authentication.
 
-User will be successfully logged into the system if Credentials are right, if Username and Password does not match, user will be prompted that the credentials are wrong.                                                                
+User will be successfully logged into the system if Credentials are right, if Username and Password does not match, user will be prompted that the credentials are wrong. 
+                                                               
 Registration Page 
 
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/RegistrationPage.PNG)
  
 
 Upon clicking Sign Up Here link in the Login Page user will be prompted to Registration page,
@@ -151,32 +162,31 @@ User will now be prompted to Login Page, Some fields in the Registration Page ar
 
 
 Home Page
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage1.PNG)
  
- 
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage2.PNG)
  
 Home page consists of a Tab which links to Contact, About Us pages and to Logout from the System. It takes the User Input of Destination, from and to dates of the trip, Budget of the User and Interests.
 About Us
+![]( https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/AboutPageNew.PNG)
  
 This page tells about why a user should be using our website.
 Contact Page
- 
-
-
-Please find Github Wiki below:
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/ContactPageNew.PNG) 
 
 Project Management
 Board Issues:
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/increment2_issues.png)
 
 ZenHub report:
 
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Increment2_Burndownchart.PNG)
 
 
 
 Contribution chart:
 
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/Contributions_Increment2.PNG)
 
 
 References:
