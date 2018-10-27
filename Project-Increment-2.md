@@ -17,22 +17,24 @@ a)	Login Page
 
 
 b)	Register Page
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/RegisterPage.PNG)
 c)	About Page
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/AboutPage.PNG)
 
 
 
 d)	Contact Page
- 
+ ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/ContactPage.PNG)
 
 e)	Home Page
-
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage.PNG)
 
 
  
 f)	Displaying search results in Home Page
-https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage3.PNG
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/WireFrameIncrement2HomePage.PNG)
+
 
 
  
@@ -165,6 +167,8 @@ Home Page
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage1.PNG)
  
 ![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage2.PNG)
+
+![](https://github.com/shannu1221/CS5551_Team8_Project/blob/master/Documentation/HomePage3.PNG)
  
 Home page consists of a Tab which links to Contact, About Us pages and to Logout from the System. It takes the User Input of Destination, from and to dates of the trip, Budget of the User and Interests.
 About Us
